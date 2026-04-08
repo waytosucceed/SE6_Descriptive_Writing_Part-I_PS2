@@ -1,0 +1,39 @@
+{
+  "heading": "SE6_Descriptive Writing Part 1(Writing)",
+  "topics": [
+    {
+      "heading": "Descriptive Writing Part 1(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Tenuous”, which means - Weak, fragile, or lacking a strong foundation.",
+          "text_area": "",
+          "answer": ["The evidence against the suspect was tenuous, relying only on circumstantial details."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Evanescing”, which means - Gradually fading away, vanishing like vapour.",
+          "text_area": "",
+          "answer": ["The colours of the sunset were evanescing into the darkening sky."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Ebbed”, which means - Receded, declined, or diminished (often used for tides, strength, or emotions).",
+          "text_area": "",
+          "answer": ["His confidence ebbed after repeated failures, leaving him hesitant to try again."]
+        },
+        
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "<b><i>Describe your school on a Sunday.</b></i><br>Read the following instructions clearly before you start:<br>Break down the prompt to identify and define the key components. <br>Then write a sentence explaining what this question is really asking you to do.<br>Brainstorm ideas by creating a sensory map.<br>Once you are done, you can begin writing:<ul><li>Use proper structure. (multiple paragraphs allowed)</li><li>Try to incorporate any 2 to 5 of the following techniques:</li><ul><li>Sensory details</li><li>Show not tell</li><li>Mood</li><li>Figurative language</li><li>Shifting perspective (zoom in and out)</li></ul></ul>(Word limit - 250 words max.)",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
